@@ -1,0 +1,7 @@
+name: MoveCheck
+version: 1.0
+main: movecheck.MoveCheck
+api-version: '1.21'
+permissions:
+  anticheat.bypass:
+    default: false
