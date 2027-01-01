@@ -1,7 +1,0 @@
-name: FakeOres
-version: 1.0
-main: fakeores.FakeOres
-api-version: '1.21'
-permissions:
-  fakeores.bypass:
-    default: false
